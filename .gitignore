@@ -1,10 +1,10 @@
 # Data files
-data
-output
 data/*
+!data/.gitkeep
 db/*
 archive
 output/*
+!output/.gitkeep
 
 # User-specific saved defaults (sheet name, header row, data start row)
 settings/defaults.json
